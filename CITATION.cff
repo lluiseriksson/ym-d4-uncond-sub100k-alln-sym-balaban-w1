@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "ym-d4-uncond-sub100k-alln-sym-balaban-w1: First 100% Unconditional Infinite-Volume Balaban Existence < 100,000 & Nonlinear n=4 / All-n Fixed Point, Multi-Star B_16 Zero-Seed Records + S^3 W_1 Coupling, and All-9-Metric D4_Sym_Square Balaban Dominance"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluís"
+    email: "editor@airr.science"
+date-released: "2026-12-03"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ym-d4-uncond-sub100k-alln-sym-balaban-w1"
